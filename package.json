@@ -1,0 +1,18 @@
+{
+  "name": "enhanced-multer-file-uploader",
+  "version": "1.0.1",
+  "description": "This package comes with default auto completed configuration of multer setup.",
+  "keywords": [
+    "multer"
+  ],
+  "license": "ISC",
+  "author": "Srijan Tripathi",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "multer": "^2.0.2"
+  }
+}
